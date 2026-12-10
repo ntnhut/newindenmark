@@ -25,6 +25,7 @@ Fra og med vinteren 2021 blev indfødsretsprøven udvidet fra 40 til 45 spørgsm
 .. toctree::
    :maxdepth: 1
 
+   2026.11
    2026.06
    2025.11
    2025.05

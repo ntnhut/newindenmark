@@ -1,0 +1,279 @@
+Indfødsretsprøven 2026 November
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 45 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvilket parti var Anders Fogh Rasmussen formand for, da han var statsminister 2001-09?
+
+    1. [ ] Dansk Folkeparti
+    2. [ ] Det Konservative Folkeparti
+    3. [x] Venstre
+
+    ## Hvilket af følgende partier er en del af Danmarks nuværende regering?
+
+    1. [ ] Enhedslisten
+    2. [ ] Alternativet
+    3. [x] SF
+
+    ## Hvornår blev det forbudt for lærere at slå eleverne i folkeskolen?
+
+    1. [x] 1967
+    2. [ ] 1987
+    3. [ ] 2007
+
+    ## Hvad steg så meget i pris i både 1973 og 1979, at det udløste økonomiske kriser i blandt andet Danmark?
+
+    1. [ ] Naturgas
+    2. [ ] Kul
+    3. [x] Olie
+
+    ## På hvilken dato blev Danmark besat af Tyskland i 1940?
+
+    1. [x] 9\. april
+    2. [ ] 9\. juli
+    3. [ ] 9\. oktober
+
+    ## I hvilket af de følgende årtier var Thorvald Stauning statsminister?
+
+    1. [x] 1930'erne
+    2. [ ] 1950'erne
+    3. [ ] 1970'erne
+
+    ## Hvilken af følgende er Danmarks nationalsang?
+
+    1. [ ] I Danmark er jeg født
+    2. [x] Der er et yndigt land
+    3. [ ] I alle de riger og lande
+
+    ## Hvad er Trine Dyrholm (f. 1972) særligt kendt for?
+
+    1. [ ] Hun er arkitekt
+    2. [ ] Hun er billedkunstner
+    3. [x] Hun er skuespiller
+
+    ## Hvilken roman er skrevet af Tove Ditlevsen (1917-76)?
+
+    1. [ ] Det Forsømte Forår
+    2. [x] Barndommens Gade
+    3. [ ] Midt i en Jazztid
+
+    ## Hvem skrev "Gesta Danorum" (Danernes bedrifter) omkring år 1200, der indeholder fortællinger om Danmarks tidlige historie?
+
+    1. [x] Saxo
+    2. [ ] Leonora Christina
+    3. [ ] Søren Kierkegaard
+
+    ## Hvor mange kommuner er der i Danmark?
+
+    1. [x] 98
+    2. [ ] 131
+    3. [ ] 156
+
+    ## Hvordan har dagpengeperioden for arbejdsløse udviklet sig siden 1994?
+
+    1. [ ] Den er blevet længere
+    2. [ ] Den er uændret
+    3. [x] Den er blevet kortere
+
+    ## Hvor stor en andel af Danmarks befolkning udgøres af indvandrere og deres efterkommere?
+
+    1. [ ] Cirka 9 procent
+    2. [x] Cirka 17 procent
+    3. [ ] Cirka 25 procent
+
+    ## Hvilken funktion havde Kronborg Slot i Helsingør i perioden 1429-1857?
+
+    1. [ ] Hjemsted for Højesteret
+    2. [x] Opkrævning af told fra skibe, der sejlede gennem Øresund
+    3. [ ] Gravsted for danske konger og dronninger
+
+    ## Hvad kan man besøge i Odense?
+
+    1. [x] H.C. Andersens Hus
+    2. [ ] Kunstmuseet ARoS
+    3. [ ] Glyptoteket
+
+    ## Hvilken ø er blandt andet kendt for sine runde kirker?
+
+    1. [ ] Lolland
+    2. [ ] Samsø
+    3. [x] Bornholm
+
+    ## Hvad indebar reformationen i Danmark i 1500-tallet?
+
+    1. [ ] Der blev indført religionsfrihed i Danmark
+    2. [x] Den danske kirke blev adskilt fra den katolske kirke
+    3. [ ] Der blev oprettet klostre med nonner og munke
+
+    ## Hvilke af følgende krige prægede Danmark i 1600-tallet?
+
+    1. [ ] De Slesvigske Krige
+    2. [x] Svenskekrigene
+    3. [ ] Englandskrigene
+
+    ## Hvilket land kommer dronning Mary oprindeligt fra?
+
+    1. [ ] USA
+    2. [ ] Storbritannien
+    3. [x] Australien
+
+    ## Er Grønland og Færøerne en del af EU?
+
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Er Island en del af det danske rigsfællesskab?
+
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvornår blev Danmark medlem af FN?
+
+    1. [x] 1945
+    2. [ ] 1958
+    3. [ ] 1971
+
+    ## Hvem består Rådet for Den Europæiske Union af?
+
+    1. [ ] Politikere direkte valgt af EU's befolkninger
+    2. [ ] Embedsmænd udpeget af EU-Kommissionen
+    3. [x] Ministre fra medlemsstaternes regeringer
+
+    ## Hvilket af de danske EU-forbehold blev afskaffet ved en folkeafstemning i 2022?
+
+    1. [ ] EU's fælles valuta (euroforbeholdet)
+    2. [x] EU's forsvars- og sikkerhedspolitik (forsvarsforbeholdet)
+    3. [ ] EU's fælles rets- og udlændingepolitik (retsforbeholdet)
+
+    ## Hvad kendetegnede Danmarks forsvarspolitik gennem det meste af Den Kolde Krig?
+
+    1. [ ] Danmark var allieret med Sovjetunionen gennem Warszawa-pagten
+    2. [ ] Danmark var neutralt
+    3. [x] Danmark var allieret med USA gennem NATO
+
+    ## Hvornår er landegrænsen mellem Danmark og Tyskland sidst blevet ændret?
+
+    1. [ ] 1740
+    2. [ ] 1830
+    3. [x] 1920
+
+    ## I hvilket århundrede åbnede Danmarks første jernbane?
+
+    1. [ ] 1600-tallet
+    2. [ ] 1700-tallet
+    3. [x] 1800-tallet
+
+    ## Hvilket parti blev i 2022 stiftet af tidligere minister Inger Støjberg?
+
+    1. [x] Danmarksdemokraterne
+    2. [ ] Moderaterne
+    3. [ ] Nye Borgerlige
+
+    ## Bliver et parti normalt valgt ind i Folketinget, hvis det får 1 procent af stemmerne?
+
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Er der en grænse for, hvor mange valgperioder den samme person kan være statsminister?
+
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvilket af følgende områder har regionerne ansvaret for driften af?
+
+    1. [ ] Børnehaver
+    2. [ ] Folkeskolen
+    3. [x] Sygehuse
+
+    ## Hvortil kan man normalt appellere en afgørelse fra byretten?
+
+    1. [x] Landsretten
+    2. [ ] Højesteret
+
+    ## Hvem af følgende har til opgave at kontrollere offentlige myndigheders sagsbehandling?
+
+    1. [ ] Pressenævnet
+    2. [x] Folketingets Ombudsmand
+    3. [ ] Etisk Råd
+
+    ## Hvem afgør om en borger skal varetægtsfængsles?
+
+    1. [ ] En advokat
+    2. [x] En dommer
+    3. [ ] En politibetjent
+
+    ## Hvor stor en andel af Danmarks areal er opdyrket landbrugsjord?
+
+    1. [ ] Cirka 20 procent
+    2. [ ] Cirka 40 procent
+    3. [x] Cirka 60 procent
+
+    ## Hvilken af følgende musikfestivaler i sommeren 2026 havde flest gæster?
+
+    1. [ ] Tinderbox
+    2. [x] Roskilde Festival
+    3. [ ] Smukfest
+
+    ## Hvad vedtog Folketinget en lov om i september 2026?
+
+    1. [ ] Ændret told på import af fødevarer fra udlandet (toldloven)
+    2. [ ] Hvor der må ligge landbrug (planloven)
+    3. [x] Hvor meget gødning der må spredes på markerne (gødskningsloven)
+
+    ## I hvilket land var Kong Frederik og Dronning Mary til kongelig begravelse i september 2026?
+
+    1. [x] Norge
+    2. [ ] Sverige
+    3. [ ] Holland
+
+    ## Hvad viste en international PISA-undersøgelse fra september 2026 om niveauet i læsning blandt 15-årige skoleelever i Danmark?
+
+    1. [ ] At de er blevet bedre til at læse siden 2022
+    2. [x] At de er blevet dårligere til at læse siden 2022
+
+    ## Hvad er det primære fokus i aftalen fra september 2026 mellem Grønland, Danmark og USA?
+
+    1. [ ] Sundhedspolitik
+    2. [ ] Retspolitik
+    3. [x] Sikkerhedspolitik
+
+    ## Hvad er den seksuelle lavalder i Danmark?
+
+    1. [ ] 13 år
+    2. [x] 15 år
+    3. [ ] 18 år
+
+    ## Er det som udgangspunkt tilladt for politiet at aflytte en borgers telefon uden tilladelse fra en dommer?
+
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Er det som udgangspunkt strafbart at udtale sig kritisk om andres religion?
+
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Er der en regel i dansk lov om, at arbejdsgivere ikke må behandle ansøgere til en ledig stilling forskelligt på grund af deres seksuelle orientering?
+
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvilken placering ligger Danmark på ud af 182 lande i verden i forhold til at have mindst korruption i den offentlige sektor (Transparency International, Corruption Perception Index, 2025)?
+
+    1. [x] 1-5
+    2. [ ] 11-15
+    3. [ ] 21-25

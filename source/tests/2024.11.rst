@@ -18,6 +18,7 @@ Tid: 45 minutter
     text_color: black
 
     shuffle_questions: false
+    shuffle_answers: false
 
     ---
 
@@ -105,14 +106,24 @@ Tid: 45 minutter
     2. [ ] Sønderborg
     3. [x] Skagen
 
-    ## Hvilket af følgende områder har regionerne ansvaret for driften af?
-    1. [ ] Politiet
+    ## Hvilken funktion havde Kronborg Slot i Helsingør frem til 1857?
+    1. [ ] Hjemsted for Højesteret
+    2. [ ] Gravsted for danske konger og dronninger
+    3. [x] Opkrævning af told fra skibe, der sejlede gennem Øresund
+
+    ## Hvilken ø er blandt andet kendt for sine runde kirker?
+    1. [x] Bornholm
+    2. [ ] Samsø
+    3. [ ] Langeland
+
+    ## Hvilket af følgende områder har staten ansvaret for driften af?
+    1. [x] Politiet
     2. [ ] Børnehaver
-    3. [x] Sygehuse
+    3. [ ] Sygehuse
 
     ## Hvem afgør, om en borger skal varetægtsfængsles?
-    1. [x] En advokat
-    2. [ ] En dommer
+    1. [ ] En advokat
+    2. [x] En dommer
     3. [ ] En politibetjent
 
     ## Hvad er moms?
@@ -126,36 +137,26 @@ Tid: 45 minutter
     3. [ ] Hvert femte år
 
     ## Hvad hedder Færøernes største by?
-    1. [x] Reykjavik
+    1. [ ] Reykjavik
     2. [ ] Nuuk
-    3. [ ] Tórshavn
+    3. [x] Tórshavn
 
     ## Hvilket land anlagde en militær base i det nordlige Grønland i begyndelsen af 1950'erne?
     1. [ ] Canada
-    2. [x] Tyskland
-    3. [ ] USA
+    2. [ ] Tyskland
+    3. [x] USA
 
-    ## Hvornår er landegrænsen mellem Danmark og Tyskland sidst blevet ændret?
-    1. [ ] 1720
-    2. [ ] 1820
-    3. [x] 1920
+    ## Hvilket land blev Danmark angrebet og besejret af i Slaget på Reden i 1801 under Napoleonskrigene?
+    1. [x] Storbritannien
+    2. [ ] Nederlandene
+    3. [ ] Spanien
 
-    ## Hvilken af følgende opgaver varetager kommunerne?
-    1. [ ] Forsvar
-    2. [ ] Sygehuse
-    3. [x] Folkeskoler
+    ## Hvilken religion var den mest udbredte i Danmark i middelalderen (cirka 1050-1500)?
+    1. [ ] Ortodoks kristendom
+    2. [x] Katolsk kristendom
+    3. [ ] Protestantisk kristendom
 
-    ## Hvad er et af formålene med FN’s 17 verdensmål?
-    1. [x] At sikre ligestilling mellem kønnene
-    2. [ ] At sikre alle lande vetoret i FN
-    3. [ ] At afskaffe alle former for social ulighed
-
-    ## Hvilken af følgende opgaver er staten ansvarlig for driften af?
-    1. [ ] Jobcentre
-    2. [x] De videregående uddannelser
-    3. [ ] Ældrepleje
-
-    ## I hvilket århundrede begyndte en stor del af befolkningen at flytte fra landet til byerne?
+    ## I hvilket af følgende århundreder fandt dansk slavehandel mellem Afrika og de danske kolonier i Caribien sted?
     1. [ ] 1100-tallet
     2. [ ] 1400-tallet
     3. [x] 1700-tallet
@@ -176,9 +177,9 @@ Tid: 45 minutter
     3. [ ] WTO
 
     ## På hvilken dato markeres Danmarks befrielse i 1945 efter fem års tysk besættelse?
-    1. [ ] *8. marts*
-    2. [ ] *9. april*
-    3. [x] *5. maj*
+    1. [ ] 8\. marts
+    2. [ ] 9\. april
+    3. [x] 5\. maj
 
     ## Hvad blev der afholdt en folkeafstemning om i 1972?
     1. [x] Danmarks indtræden i EF

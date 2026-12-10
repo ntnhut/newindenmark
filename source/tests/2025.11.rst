@@ -14,6 +14,7 @@ Tid: 45 minutter
     secondary_color: lightgray
     text_color: black
     shuffle_questions: false
+    shuffle_answers: false
     ---
 
     ## Hvilken politisk bevægelse var rødstrømpebevægelsen en del af?
@@ -189,7 +190,7 @@ Tid: 45 minutter
     2. [x] At bønderne havde begrænset ret til at flytte
     3. [ ] At kristendommen var den eneste tilladte religion
 
-    ## Hvilken af følgende åbnede i Danmark i 1840’erne?
+    ## Hvilken af følgende åbnede i Danmark i 1840'erne?
 
     1. [ ] Den første lufthavn
     2. [ ] Den første motorvej

@@ -18,6 +18,7 @@ Tid: 45 minutter
     text_color: black
 
     shuffle_questions: false
+    shuffle_answers: false
 
     ---
 
@@ -111,62 +112,61 @@ Tid: 45 minutter
     ## Hvad er Knud Rasmussen (1879-1933) særlig kendt for?
 
     1. [x] Han var polarforsker
-    2. [ ] Han var kunstmaler
-    3. [ ] Han var komponist
+    2. [ ] Han var atomfysiker
+    3. [ ] Han var billedhugger
 
-    ## Hvilken af følgende ordninger er en del af velfærdssamfundets serviceydelser?
+    ## Hvad er P.S. Krøyer (1851-1909) særlig kendt for?
 
-    1. [ ] Folkepensionen
-    2. [ ] SU (Statens Uddannelsesstøtte)
-    3. [x] Folkeskolen
+    1. [ ] Han var forfatter
+    2. [ ] Han var komponist
+    3. [x] Han var kunstmaler
 
-    ## Hvad hedder det fælles forsvarssamarbejde, Danmark er medlem af?
+    ## I hvilken dansk by kan man besøge H.C. Andersens Hus?
 
-    1. [ ] EU
-    2. [x] NATO
-    3. [ ] FN
+    1. [ ] Aarhus
+    2. [x] Odense
+    3. [ ] København
 
-    ## Hvad betyder flexicurity-modellen på det danske arbejdsmarked?
+    ## Langs hvilken kyst i Danmark ligger der særligt mange bunkere, som tyskerne fik bygget under 2. Verdenskrig?
 
-    1. [ ] At det er let at afskedige medarbejdere, men staten blander sig i løn- og arbejdsvilkår
-    2. [ ] At det er svært at afskedige medarbejdere, men de arbejdsløse får understøttelse
-    3. [x] At det er let at afskedige medarbejdere, men de arbejdsløse får understøttelse
+    1. [ ] Lollands sydkyst
+    2. [ ] Sjællands østkyst
+    3. [x] Jyllands vestkyst
 
-    ## Hvordan afgøres det, om man skal aftjene værnepligt, hvis der ikke er frivillige nok?
+    ## Hvornår blev Nordslesvig, i dag kaldet Sønderjylland, genforenet med Danmark?
 
-    1. [ ] Ved tilfældig udvælgelse af de bedst egnede
-    2. [ ] Ved en samfundsværnspligt
-    3. [x] Ved lodtrækning
+    1. [ ] 1864
+    2. [ ] 1901
+    3. [x] 1920
 
-    ## Hvor stor en andel af den erhvervsaktive befolkning (16-64 år) i Danmark er i beskæftigelse?
+    ## Hvad kendetegnede Danmark i middelalderen (1050-1500)?
 
-    1. [ ] Cirka én ud af to
-    2. [x] Cirka tre ud af fire
-    3. [ ] Cirka ni ud af ti
+    1. [ ] Danmark fik kolonier i Afrika og Caribien
+    2. [x] Der blev bygget tusindvis af kirker
+    3. [ ] Danmark fik en demokratisk grundlov
 
-    ## Hvad er et af formålene med FN’s 17 verdensmål om bæredygtig udvikling?
+    ## Hvilke af følgende er navne på guder i vikingetidens religion ’asatroen’?
 
-    1. [ ] At forbyde alle former for brug af fossile brændsler
-    2. [ ] At afskaffe alle former for social ulighed
-    3. [x] At sikre ligestilling mellem kønnene
+    1. [ ] Thyra og Gorm
+    2. [ ] Ingrid og Saxo
+    3. [x] Freja og Thor
 
-    ## Hvilken organisation ligger bag udarbejdelsen af Den Europæiske Menneskerettighedskonvention fra 1950?
+    ## I hvilket årti åbnede Danmarks første jernbane?
 
-    1. [ ] EU
-    2. [ ] FN
-    3. [x] Europarådet
+    1. [ ] 1740’erne
+    2. [ ] 1790’erne
+    3. [x] 1840’erne
 
-    ## Hvor mange lande er i dag medlem af FN?
+    ## Gælder grundloven på Færøerne og i Grønland?
 
-    1. [x] Cirka 193
-    2. [ ] Cirka 220
-    3. [ ] Cirka 155
+    1. [x] Ja
+    2. [ ] Nej
 
-    ## Hvor ofte skal der afholdes valg til Europa-Parlamentet?
+    ## Hvilket symbol indgår i Grønlands flag?
 
-    1. [ ] Hvert fjerde år
-    2. [ ] Hvert tredje år
-    3. [x] Hvert femte år
+    1. [ ] Et kors
+    2. [ ] En trekant
+    3. [x] En cirkel
 
     ## Hvad er Danmark og en række andre lande forpligtet til ifølge Paris-aftalen fra 2015?
 
@@ -206,9 +206,9 @@ Tid: 45 minutter
 
     ## Hvilken dag markeres kvindernes internationale kampdag?
 
-    1. [x] *8. marts*
-    2. [ ] *9. april*
-    3. [ ] *5. juni*
+    1. [x] 8\. marts
+    2. [ ] 9\. april
+    3. [ ] 5\. juni
 
     ## Hvor gammel skal man mindst være for at købe cigaretter i Danmark?
 

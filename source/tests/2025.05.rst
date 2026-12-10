@@ -18,6 +18,7 @@ Tid: 45 minutter
     text_color: black
 
     shuffle_questions: false
+    shuffle_answers: false
 
     ---
 

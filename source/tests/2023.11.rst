@@ -14,6 +14,7 @@ Tid: 45 minutter
     secondary_color: lightgray
     text_color: black
     shuffle_questions: false
+    shuffle_answers: false
     ---
 
     ## Hvilket parti var Poul Nyrup Rasmussen formand for, da han var statsminister 1993-2001?
@@ -30,7 +31,7 @@ Tid: 45 minutter
     1. [x] Ja
     2. [ ] Nej
 
-    ## Hvem er kendt for at have beskrevet, hvordan man skal opføre sig i 'Takt og Tone - Hvordan Vi Omgås' fra 1918?
+    ## Hvem er kendt for at have beskrevet, hvordan man skal opføre sig i ’Takt og Tone – Hvordan Vi Omgås’ fra 1918?
     1. [ ] Herman Bang
     2. [x] Emma Gad
     3. [ ] Karen Blixen
@@ -43,7 +44,7 @@ Tid: 45 minutter
     ## Hvem består Europa-Parlamentet af?
     1. [ ] Embedsmænd udpeget af EU-Kommissionen
     2. [ ] Ministre fra medlemsstaternes regeringer
-    3. [x] Politikere direkte valgt af EU's befolkninger
+    3. [x] Politikere direkte valgt af EU’s befolkninger
 
     ## Hvortil kan man normalt appellere en afgørelse fra byretten?
     1. [x] Landsretten
@@ -59,7 +60,7 @@ Tid: 45 minutter
     2. [x] Han var opdagelsesrejsende
     3. [ ] Han var komponist
 
-    ## Hvilket politisk parti blev dannet i slutningen af 1950'erne af en gruppe tidligere medlemmer af Danmarks Kommunistiske Parti (DKP)?
+    ## Hvilket politisk parti blev dannet i slutningen af 1950’erne af en gruppe tidligere medlemmer af Danmarks Kommunistiske Parti (DKP)?
     1. [x] Socialistisk Folkeparti
     2. [ ] Alternativet
     3. [ ] Radikale Venstre
@@ -103,7 +104,7 @@ Tid: 45 minutter
     2. [ ] Kirken
     3. [x] Kongen
 
-    ## Hvad karakteriserede blandt andet 1960'erne i Danmark?
+    ## Hvad karakteriserede blandt andet 1960’erne i Danmark?
     1. [ ] Oliekrise og høj arbejdsløshed
     2. [x] Høj økonomisk vækst med stor stigning i produktion og forbrug
 

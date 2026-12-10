@@ -14,6 +14,7 @@ Tid: 45 minutter
     secondary_color: lightgray
     text_color: black
     shuffle_questions: false
+    shuffle_answers: false
     ---
 
     ## Hvilken konge står bag opførelsen af blandt andet Rundetårn og Rosenborg Slot i København?
@@ -39,7 +40,7 @@ Tid: 45 minutter
     2. [x] Tyskland
     3. [ ] Rusland
 
-    ## Hvem har designet "Your rainbow panorama" (Din regnbueudsigt), der er placeret oven på kunstmuseet ARoS i Aarhus?
+    ## Hvem har designet ”Your rainbow panorama” (Din regnbueudsigt), der er placeret oven på kunstmuseet ARoS i Aarhus?
     
     1. [ ] Arne Jacobsen
     2. [x] Olafur Eliasson
@@ -57,7 +58,7 @@ Tid: 45 minutter
     2. [ ] I op til tre døgn
     3. [ ] I op til én uge
 
-    ## Hvad karakteriserede blandt andet 1960'erne i Danmark?
+    ## Hvad karakteriserede blandt andet 1960’erne i Danmark?
     
     1. [ ] Oliekrise og høj arbejdsløshed
     2. [x] Høj økonomisk vækst med stor stigning i produktion og forbrug
@@ -121,7 +122,7 @@ Tid: 45 minutter
     2. [x] 1920
     3. [ ] 1945
 
-    ## 19. Hvad var middel-levetiden for kvinder i 2019-2020?
+    ## Hvad var middel-levetiden for kvinder i 2019-2020?
     
     1. [ ] 78-79 år
     2. [x] 83-84 år
@@ -140,9 +141,9 @@ Tid: 45 minutter
 
     ## I hvilket årti åbnede Danmarks første jernbanestrækning?
     
-    1. [ ] 1780'erne
-    2. [x] 1840'erne
-    3. [ ] 1910'erne
+    1. [ ] 1780’erne
+    2. [x] 1840’erne
+    3. [ ] 1910’erne
 
     ## Hvilken af følgende bygninger har den kendte danske arkitekt og designer Arne Jacobsen tegnet?
     
@@ -168,7 +169,7 @@ Tid: 45 minutter
     2. [x] Mindst hvert fjerde år
     3. [ ] Mindst hvert femte år
 
-    ## Hvilket politisk parti blev dannet i slutningen af 1950'erne som udbryder af Danmarks Kommunistiske Parti (DKP)?
+    ## Hvilket politisk parti blev dannet i slutningen af 1950’erne som udbryder af Danmarks Kommunistiske Parti (DKP)?
     
     1. [ ] Enhedslisten
     2. [ ] Det Radikale Venstre
@@ -186,11 +187,11 @@ Tid: 45 minutter
     2. [ ] Cirka 470 meter over havets overflade
     3. [ ] Cirka 770 meter over havets overflade
 
-    ## Omkring hvilken krig blev Danmark ramt af influenza-epidemien "Den Spanske Syge"?
+    ## Omkring hvilken krig blev Danmark ramt af influenza-epidemien ”Den Spanske Syge”?
     
-    1. [ ] *2. Slesvigske Krig*
-    2. [x] *1. Verdenskrig*
-    3. [ ] *2. Verdenskrig*
+    1. [ ] 2\. Slesvigske Krig
+    2. [x] 1\. Verdenskrig
+    3. [ ] 2\. Verdenskrig
 
     ## Hvor mange indbyggere har Færøerne?
     
@@ -204,13 +205,13 @@ Tid: 45 minutter
     2. [ ] Anker Jørgensen
     3. [ ] Poul Nyrup Rasmussen
 
-    ## Hvorfor kaldes folketingsvalget i 1973 for "Jordskredsvalget"?
+    ## Hvorfor kaldes folketingsvalget i 1973 for ”Jordskredsvalget”?
     
     1. [ ] Fordi der blev valgt flere kvinder end mænd til Folketinget
     2. [x] Fordi mange vælgere stemte på nye partier
     3. [ ] Fordi Socialdemokratiet opnåede absolut flertal
 
-    ## Hvem har skrevet romanen "Barndommens Gade" fra 1943?
+    ## Hvem har skrevet romanen ”Barndommens Gade” fra 1943?
     
     1. [ ] Naja Marie Aidt
     2. [ ] Leonora Christina Skov
@@ -227,7 +228,7 @@ Tid: 45 minutter
     2. [ ] Hækkeløb
     3. [ ] Svømning
 
-    ## Hvem opløste i september 2021 foreningen "Loyal to Familia"?
+    ## Hvem opløste i september 2021 foreningen ”Loyal to Familia”?
     
     1. [ ] Folketinget
     2. [ ] Regeringen

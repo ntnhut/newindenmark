@@ -14,6 +14,7 @@ Tid: 45 minutter
     secondary_color: lightgray
     text_color: black
     shuffle_questions: false
+    shuffle_answers: false
     ---
 
     ## Hvilket af følgende områder har kommunerne ansvaret for driften af?
@@ -37,7 +38,7 @@ Tid: 45 minutter
     3. [ ] Det Konservative Folkeparti
 
     ## Hvem består Rådet for Den Europæiske Union af?
-    1. [ ] Politikere direkte valgt af EU's befolkninger
+    1. [ ] Politikere direkte valgt af EU’s befolkninger
     2. [ ] Embedsmænd udpeget af EU-Kommissionen
     3. [x] Ministre fra medlemsstaternes regeringer
 
@@ -90,14 +91,14 @@ Tid: 45 minutter
     2. [x] Det er faldet
 
     ## Hvem var Danmarks første socialdemokratiske statsminister?
-    1. [ ] Thorvald Stauning
+    1. [x] Thorvald Stauning
     2. [ ] Jens Otto Krag
     3. [ ] Anker Jørgensen
 
     ## I forbindelse med hvilken krig blev Danmark ramt af influenzaepidemien Den Spanske Syge?
-    1. [ ] *2. Slesvigske Krig*
-    2. [x] *1. Verdenskrig*
-    3. [ ] *2. Verdenskrig*
+    1. [ ] 2\. Slesvigske Krig
+    2. [x] 1\. Verdenskrig
+    3. [ ] 2\. Verdenskrig
 
     ## Hvem skrev romanen Lykke-Per omkring år 1900?
     1. [ ] Amalie Skram
@@ -147,7 +148,7 @@ Tid: 45 minutter
     3. [ ] Cirka 770 meter
 
     ## Hvornår blev Danmark medlem af NATO?
-    1. [ ] 1949
+    1. [x] 1949
     2. [ ] 1957
     3. [ ] 1973
 

@@ -14,6 +14,7 @@ Tid: 45 minutter
     secondary_color: lightgray
     text_color: black
     shuffle_questions: false
+    shuffle_answers: false
     ---
 
     ## Hvad har regionerne ansvaret for driften af?

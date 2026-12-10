@@ -14,6 +14,7 @@ Tid: 45 minutter
     secondary_color: lightgray
     text_color: black
     shuffle_questions: false
+    shuffle_answers: false
     ---
 
     ## I hvilket årti blev Danmark ramt af en flerårig økonomisk krise, som blev udløst af store prisstigninger på olie?
@@ -89,9 +90,9 @@ Tid: 45 minutter
 
     ## Hvilken dag markeres kvindernes internationale kampdag?
 
-    1. [x] Den 8. marts
-    2. [ ] Den 4. maj
-    3. [ ] Den 5. juni
+    1. [x] 8\. marts
+    2. [ ] 4\. maj
+    3. [ ] 5\. juni
 
     ## Hvornår blev Nina Bang udnævnt til Danmarks første kvindelige minister?
 
@@ -170,7 +171,7 @@ Tid: 45 minutter
     2. [ ] Astrid Krag
     3. [ ] Morten Bødskov
 
-    ## Hvilke af følgende er navne på guder i vikingetidens religion ’asatroen’?
+    ## Hvilke af følgende er navne på guder i vikingetidens religion 'asatroen'?
 
     1. [ ] Thyra og Gorm
     2. [ ] Ingrid og Absalon
@@ -205,7 +206,7 @@ Tid: 45 minutter
     2. [ ] Regionerne
     3. [ ] Staten
 
-    ## Hvad blev aftalt i ’Den Grønne Trepart’ mellem regeringen, kommunerne og en række organisationer i juni 2024?
+    ## Hvad blev aftalt i 'Den Grønne Trepart' mellem regeringen, kommunerne og en række organisationer i juni 2024?
 
     1. [ ] At reducere kvoterne for, hvor meget der må fiskes i dansk farvand
     2. [x] At en del af Danmarks landbrugsjord skal omdannes til natur

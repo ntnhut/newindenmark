@@ -32,6 +32,10 @@ This project aims to:
 3. Generate quiz files in **Quizdown** format.  
 4. Build and host them on [Read the Docs](https://dktests.readthedocs.io/index.html).
 
+For the text-export workflow, use the reusable
+[conversion skill](.agents/skills/convert-indfoedsretsproeven/SKILL.md) with
+both the question paper and its official answer key.
+
 
 ## 💡 Sources of content
 
